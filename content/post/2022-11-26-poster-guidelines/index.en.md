@@ -38,6 +38,7 @@ Powerpoint templates are the current standard method for creating scientific pos
     - Trifold tabletop templates are seldom used. 
     - Common sizes for professional conferences are 36" x 48" (3h'x4w'), but 24" x 36" (2h'x3w') is also okay for class purposes.  
     - Choose either a three, or four column layout by following the instructions along the right sidebar. 
+* [More templates here](https://www.posternerd.com/sciposters-templates) - has 24" x 36" options
 
 ## Collaboration
 
@@ -109,13 +110,16 @@ The following sections of information must be included in each poster. The choic
 
 ### Graphics
 * Copy/pasted graphics do not scale up well and will print out very pixelated or blurry. 
-* Guidance for using R: Finalize the plot, save it to an R object, then use `ggsave` to save the image to a file on your computer. Then import this plot into your powerpoint. 
+* Guidance for using R: Finalize the plot then use `ggsave` to save the image to a file on your computer. Then import this plot into your powerpoint. 
 
 ```
-plot1 <- ggplot(mtcars, aes(x=mpg, y=wt)) + geom_point() # save the plot
-ggsave(plot1, # name of the plot
-        "mtcars.pdf", # name of the file. This will export to your working directory. 
-        width = 6, height = 6, units = "in") # size of the plot
+ggplot(analysis.data, aes(x=`Bill Length (mm)`, 
+                          y = `Bill Depth (mm)`, 
+                          color = Sex)) + 
+  geom_point() + 
+  theme_bw(base_size=18) 
+  ggsave(filename = "myplot.png",  plot = get_last_plot(),
+         width = 6, height = 6, units = "in")
 ```
 
 * Always best to save the file larger rather than smaller, then manually shrink down in PPT
