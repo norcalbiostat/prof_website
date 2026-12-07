@@ -8,7 +8,7 @@ tags: []
 subtitle: ''
 summary: ''
 authors: []
-lastmod: '2026-05-03'
+lastmod: '2026-12-07'
 featured: no
 image:
   caption: ''
@@ -19,7 +19,7 @@ projects: []
 ---
 
 
-This post contains general guidelines on how to make a scientific poster. You should always check the standards and requirements for the specific conference, site or session where you will be presenting. _Updated 05-2026_
+This post contains general guidelines on how to make a scientific poster. You should always check the standards and requirements for the specific conference, site or session where you will be presenting. _Updated 12-2026_
 
 # Quick links to content on this page
 
@@ -41,7 +41,7 @@ Powerpoint templates are the current standard method for creating scientific pos
 
 ## Collaboration
 
-* If you are working with a partner on this project, you can upload your powerpoint template to Google Drive. It will keep the correct scaling and allow you to simultaneously edit the file.
+* To effectively work with a partner on this project, upload your powerpoint template to Google Drive. It will keep the correct scaling and allow you to simultaneously edit the file in Google Slides. 
 
 
 # Content
@@ -91,8 +91,7 @@ The following sections of information must be included in each poster. The choic
 # Aestetics
 
 ### Font size
-* Readable from 10 feet
-* This tends to be at least 20-24 pt font. If using a template, stick with their defaults. 
+* Use the template default. If you change anything (e.g. headers), be consistent across the whole poster. 
 * If presenting an e-poster err on the side of larger font, upwards of 30
 * Bullets vs. Paragraphs: Pretty field specific. 
     - Often the introduction or abstract is the same paragraph used when submitting the abstract for consideration. 
@@ -124,12 +123,12 @@ ggsave(plot1, # name of the plot
 * Want to see what it'll look like when scaled up? If you plan on getting your poster printed at twice the size of the file, make sure you zoom to 200% when checking that images look crisp.
 
 ### Campus Logos
-Your poster is a professional publication. It should reflect your campus properly and following guidelines (where they are listed). Every campus has official logos, colors and instructions on how to correctly use these. Below I have linked the ones I could find for Chico State. 
+Your poster is a professional publication. It should reflect your campus properly and following guidelines (where they are listed). Every campus has a visual branding guide with information about official logos, colors and instructions on how to correctly use these. 
 
-* [[University Naming]](https://www.csuchico.edu/style-guide/visual/naming.shtml)
-* [[Color Palette]](https://www.csuchico.edu/style-guide/visual/colors.shtml)
-* [[Logo and Seal]](https://www.csuchico.edu/style-guide/visual/logos.shtml)
-    - Note that certain logos are restricted for Athletics, or for official use. Use the institutional logo, or the institutional wordmark. The Seal is **NOT** appropriate for campus use. 
+<https://www.csuchico.edu/_assets/documents/brand/chico-state-brand-guide.pdf>
+
+Note that certain logos are restricted for Athletics, or for official use. Use the institutional logo, or the institutional wordmark. The Seal is **NOT** appropriate for campus use. 
+
 
 
 ### Colors in plots
@@ -141,14 +140,14 @@ Your poster is a professional publication. It should reflect your campus properl
 * Consider a colorblind friendly palette, that will also look readable in grayscale such as [Viridis](https://ggplot2.tidyverse.org/reference/scale_viridis.html)
 
 
-# Printing (as appropriate - prices are as of 2024)
+# Printing (as appropriate - prices are as of 2026)
 
 * Don't wait until the morning of to print - this is ESPECIALLY true in Spring when there are multiple poster symposiums being conducted. 
-* Don't spend more than $50! (Most off campus printers will cost more than this)
-* **Recommended option** Copy & Print center in the Library [website](https://www.csuchico.edu/copycenter/index.shtml). Prices range from $10 (18"x24") to $36 (36" x 48")
-    - The basement is expensive
-    - May be in black and white only for 2026
-* Some departments have large plotters available for students to use. (2026 - most of these are not available this year.)
+* Don't spend more than $50!
+* The Copy & Print center in the Library no longer has a large scale plotter available.
+* [University Printing Services](https://www.csuchico.edu/about/office/information-technology/services/departments/creative-media-technology.shtml) is in the basement and has 24"x36" for $30 (and 36"x48" for $72 which is too expensive). 
+* [Office Depot](https://www.officedepot.com/storelocator/ca/chico/office-depot-917) quoted $45 for 36"x48", call ahead to confirm and to get an estimate on how long it will take I would expect around 1-3 days. 
+* Check with your department to see if they have large plotters available for students to use. 
 
 
 # Evaluation Criteria
@@ -175,8 +174,6 @@ This is a general set of criteria commonly used to score posters.
     - It was clear that all team members understood what was being presented and had an equal contribution to the data analysis. One member did not dominate the presentation and questions.
     
     
-
-
 # Examples
 
 This [Google Drive](https://drive.google.com/drive/folders/17KzZcFXnTevOi_hlVVNmdFPW_ngdqhFA) folder contains a selection of sample posters, from professional conferences, graduate and undergraduate class projects. Class projects have comments regarding what made them stand out, and what could be improved. 
